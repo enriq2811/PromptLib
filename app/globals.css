@@ -1,0 +1,6 @@
+@import "tailwindcss";
+/* Enable the daisyUI plugin for Tailwind v4 */
+@plugin "daisyui";
+
+/* (Optional) small global tweaks */
+html, body { height: 100%; }
